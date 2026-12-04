@@ -1,0 +1,9 @@
+*.class
+.vscode/
+bin/
+build/
+target/
+*.log
+.env
+.DS_Store
+Thumbs.db
